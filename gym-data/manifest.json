@@ -1,0 +1,815 @@
+{
+  "snapshotAt": "2026-11-23T22:03:58.091Z",
+  "recordCount": 214382,
+  "source": "OpenStreetMap / Geofabrik",
+  "sourceUrl": "https://download.geofabrik.de/",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "columns": [
+    "id",
+    "name",
+    "latitude",
+    "longitude",
+    "kind",
+    "address",
+    "osm_version"
+  ],
+  "compressedBytes": 6634095,
+  "uncompressedBytes": 34029080,
+  "sha256": "5f561a830945722992e6745e6033c8129d4f71faf72ca1ba36d8fbfb1156ff4d",
+  "regions": [
+    {
+      "id": "africa/algeria",
+      "recordCount": 210
+    },
+    {
+      "id": "africa/angola",
+      "recordCount": 45
+    },
+    {
+      "id": "africa/benin",
+      "recordCount": 23
+    },
+    {
+      "id": "africa/botswana",
+      "recordCount": 13
+    },
+    {
+      "id": "africa/burkina-faso",
+      "recordCount": 7
+    },
+    {
+      "id": "africa/burundi",
+      "recordCount": 1
+    },
+    {
+      "id": "africa/cameroon",
+      "recordCount": 29
+    },
+    {
+      "id": "africa/canary-islands",
+      "recordCount": 463
+    },
+    {
+      "id": "africa/cape-verde",
+      "recordCount": 34
+    },
+    {
+      "id": "africa/central-african-republic",
+      "recordCount": 0
+    },
+    {
+      "id": "africa/chad",
+      "recordCount": 1
+    },
+    {
+      "id": "africa/comores",
+      "recordCount": 1
+    },
+    {
+      "id": "africa/congo-brazzaville",
+      "recordCount": 4
+    },
+    {
+      "id": "africa/congo-democratic-republic",
+      "recordCount": 7
+    },
+    {
+      "id": "africa/djibouti",
+      "recordCount": 3
+    },
+    {
+      "id": "africa/egypt",
+      "recordCount": 157
+    },
+    {
+      "id": "africa/equatorial-guinea",
+      "recordCount": 2
+    },
+    {
+      "id": "africa/eritrea",
+      "recordCount": 2
+    },
+    {
+      "id": "africa/ethiopia",
+      "recordCount": 32
+    },
+    {
+      "id": "africa/gabon",
+      "recordCount": 8
+    },
+    {
+      "id": "africa/ghana",
+      "recordCount": 49
+    },
+    {
+      "id": "africa/guinea",
+      "recordCount": 5
+    },
+    {
+      "id": "africa/guinea-bissau",
+      "recordCount": 1
+    },
+    {
+      "id": "africa/ivory-coast",
+      "recordCount": 50
+    },
+    {
+      "id": "africa/kenya",
+      "recordCount": 62
+    },
+    {
+      "id": "africa/lesotho",
+      "recordCount": 2
+    },
+    {
+      "id": "africa/liberia",
+      "recordCount": 5
+    },
+    {
+      "id": "africa/libya",
+      "recordCount": 117
+    },
+    {
+      "id": "africa/madagascar",
+      "recordCount": 38
+    },
+    {
+      "id": "africa/malawi",
+      "recordCount": 10
+    },
+    {
+      "id": "africa/mali",
+      "recordCount": 8
+    },
+    {
+      "id": "africa/mauritania",
+      "recordCount": 1
+    },
+    {
+      "id": "africa/mauritius",
+      "recordCount": 48
+    },
+    {
+      "id": "africa/morocco",
+      "recordCount": 189
+    },
+    {
+      "id": "africa/mozambique",
+      "recordCount": 22
+    },
+    {
+      "id": "africa/namibia",
+      "recordCount": 19
+    },
+    {
+      "id": "africa/niger",
+      "recordCount": 5
+    },
+    {
+      "id": "africa/nigeria",
+      "recordCount": 24
+    },
+    {
+      "id": "africa/rwanda",
+      "recordCount": 4
+    },
+    {
+      "id": "africa/saint-helena-ascension-and-tristan-da-cunha",
+      "recordCount": 0
+    },
+    {
+      "id": "africa/sao-tome-and-principe",
+      "recordCount": 0
+    },
+    {
+      "id": "africa/senegal-and-gambia",
+      "recordCount": 60
+    },
+    {
+      "id": "africa/seychelles",
+      "recordCount": 5
+    },
+    {
+      "id": "africa/sierra-leone",
+      "recordCount": 2
+    },
+    {
+      "id": "africa/somalia",
+      "recordCount": 4
+    },
+    {
+      "id": "africa/south-africa",
+      "recordCount": 392
+    },
+    {
+      "id": "africa/south-sudan",
+      "recordCount": 4
+    },
+    {
+      "id": "africa/sudan",
+      "recordCount": 11
+    },
+    {
+      "id": "africa/swaziland",
+      "recordCount": 2
+    },
+    {
+      "id": "africa/tanzania",
+      "recordCount": 80
+    },
+    {
+      "id": "africa/togo",
+      "recordCount": 4
+    },
+    {
+      "id": "africa/tunisia",
+      "recordCount": 91
+    },
+    {
+      "id": "africa/uganda",
+      "recordCount": 36
+    },
+    {
+      "id": "africa/zambia",
+      "recordCount": 16
+    },
+    {
+      "id": "africa/zimbabwe",
+      "recordCount": 18
+    },
+    {
+      "id": "antarctica",
+      "recordCount": 4
+    },
+    {
+      "id": "asia/afghanistan",
+      "recordCount": 7
+    },
+    {
+      "id": "asia/armenia",
+      "recordCount": 259
+    },
+    {
+      "id": "asia/azerbaijan",
+      "recordCount": 147
+    },
+    {
+      "id": "asia/bangladesh",
+      "recordCount": 164
+    },
+    {
+      "id": "asia/bhutan",
+      "recordCount": 18
+    },
+    {
+      "id": "asia/cambodia",
+      "recordCount": 81
+    },
+    {
+      "id": "asia/china",
+      "recordCount": 2061
+    },
+    {
+      "id": "asia/east-timor",
+      "recordCount": 10
+    },
+    {
+      "id": "asia/gcc-states",
+      "recordCount": 911
+    },
+    {
+      "id": "asia/india",
+      "recordCount": 2918
+    },
+    {
+      "id": "asia/indonesia",
+      "recordCount": 501
+    },
+    {
+      "id": "asia/iran",
+      "recordCount": 1181
+    },
+    {
+      "id": "asia/iraq",
+      "recordCount": 548
+    },
+    {
+      "id": "asia/israel-and-palestine",
+      "recordCount": 654
+    },
+    {
+      "id": "asia/japan",
+      "recordCount": 4936
+    },
+    {
+      "id": "asia/jordan",
+      "recordCount": 47
+    },
+    {
+      "id": "asia/kazakhstan",
+      "recordCount": 660
+    },
+    {
+      "id": "asia/kyrgyzstan",
+      "recordCount": 129
+    },
+    {
+      "id": "asia/laos",
+      "recordCount": 39
+    },
+    {
+      "id": "asia/lebanon",
+      "recordCount": 65
+    },
+    {
+      "id": "asia/malaysia-singapore-brunei",
+      "recordCount": 2552
+    },
+    {
+      "id": "asia/maldives",
+      "recordCount": 86
+    },
+    {
+      "id": "asia/mongolia",
+      "recordCount": 103
+    },
+    {
+      "id": "asia/myanmar",
+      "recordCount": 119
+    },
+    {
+      "id": "asia/nepal",
+      "recordCount": 216
+    },
+    {
+      "id": "asia/north-korea",
+      "recordCount": 6
+    },
+    {
+      "id": "asia/pakistan",
+      "recordCount": 307
+    },
+    {
+      "id": "asia/philippines",
+      "recordCount": 863
+    },
+    {
+      "id": "asia/south-korea",
+      "recordCount": 3352
+    },
+    {
+      "id": "asia/sri-lanka",
+      "recordCount": 98
+    },
+    {
+      "id": "asia/syria",
+      "recordCount": 101
+    },
+    {
+      "id": "asia/taiwan",
+      "recordCount": 913
+    },
+    {
+      "id": "asia/tajikistan",
+      "recordCount": 40
+    },
+    {
+      "id": "asia/thailand",
+      "recordCount": 849
+    },
+    {
+      "id": "asia/turkmenistan",
+      "recordCount": 42
+    },
+    {
+      "id": "asia/uzbekistan",
+      "recordCount": 253
+    },
+    {
+      "id": "asia/vietnam",
+      "recordCount": 584
+    },
+    {
+      "id": "asia/yemen",
+      "recordCount": 44
+    },
+    {
+      "id": "australia-oceania/american-oceania",
+      "recordCount": 19
+    },
+    {
+      "id": "australia-oceania/australia",
+      "recordCount": 4945
+    },
+    {
+      "id": "australia-oceania/cook-islands",
+      "recordCount": 1
+    },
+    {
+      "id": "australia-oceania/fiji",
+      "recordCount": 9
+    },
+    {
+      "id": "australia-oceania/ile-de-clipperton",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/kiribati",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/marshall-islands",
+      "recordCount": 3
+    },
+    {
+      "id": "australia-oceania/micronesia",
+      "recordCount": 1
+    },
+    {
+      "id": "australia-oceania/nauru",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/new-caledonia",
+      "recordCount": 36
+    },
+    {
+      "id": "australia-oceania/new-zealand",
+      "recordCount": 1126
+    },
+    {
+      "id": "australia-oceania/niue",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/palau",
+      "recordCount": 3
+    },
+    {
+      "id": "australia-oceania/papua-new-guinea",
+      "recordCount": 4
+    },
+    {
+      "id": "australia-oceania/pitcairn-islands",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/polynesie-francaise",
+      "recordCount": 13
+    },
+    {
+      "id": "australia-oceania/samoa",
+      "recordCount": 8
+    },
+    {
+      "id": "australia-oceania/solomon-islands",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/tokelau",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/tonga",
+      "recordCount": 0
+    },
+    {
+      "id": "australia-oceania/tuvalu",
+      "recordCount": 2
+    },
+    {
+      "id": "australia-oceania/vanuatu",
+      "recordCount": 5
+    },
+    {
+      "id": "australia-oceania/wallis-et-futuna",
+      "recordCount": 2
+    },
+    {
+      "id": "central-america/bahamas",
+      "recordCount": 8
+    },
+    {
+      "id": "central-america/belize",
+      "recordCount": 7
+    },
+    {
+      "id": "central-america/costa-rica",
+      "recordCount": 395
+    },
+    {
+      "id": "central-america/cuba",
+      "recordCount": 339
+    },
+    {
+      "id": "central-america/el-salvador",
+      "recordCount": 81
+    },
+    {
+      "id": "central-america/guatemala",
+      "recordCount": 112
+    },
+    {
+      "id": "central-america/haiti-and-domrep",
+      "recordCount": 107
+    },
+    {
+      "id": "central-america/honduras",
+      "recordCount": 36
+    },
+    {
+      "id": "central-america/jamaica",
+      "recordCount": 13
+    },
+    {
+      "id": "central-america/nicaragua",
+      "recordCount": 98
+    },
+    {
+      "id": "central-america/panama",
+      "recordCount": 75
+    },
+    {
+      "id": "europe/albania",
+      "recordCount": 91
+    },
+    {
+      "id": "europe/andorra",
+      "recordCount": 4
+    },
+    {
+      "id": "europe/austria",
+      "recordCount": 1853
+    },
+    {
+      "id": "europe/azores",
+      "recordCount": 54
+    },
+    {
+      "id": "europe/belarus",
+      "recordCount": 1226
+    },
+    {
+      "id": "europe/belgium",
+      "recordCount": 1790
+    },
+    {
+      "id": "europe/bosnia-herzegovina",
+      "recordCount": 158
+    },
+    {
+      "id": "europe/bulgaria",
+      "recordCount": 849
+    },
+    {
+      "id": "europe/croatia",
+      "recordCount": 587
+    },
+    {
+      "id": "europe/cyprus",
+      "recordCount": 309
+    },
+    {
+      "id": "europe/czech-republic",
+      "recordCount": 2503
+    },
+    {
+      "id": "europe/denmark",
+      "recordCount": 1368
+    },
+    {
+      "id": "europe/estonia",
+      "recordCount": 566
+    },
+    {
+      "id": "europe/faroe-islands",
+      "recordCount": 10
+    },
+    {
+      "id": "europe/finland",
+      "recordCount": 2102
+    },
+    {
+      "id": "europe/france",
+      "recordCount": 13393
+    },
+    {
+      "id": "europe/france/guyane",
+      "recordCount": 41
+    },
+    {
+      "id": "europe/georgia",
+      "recordCount": 721
+    },
+    {
+      "id": "europe/germany",
+      "recordCount": 15723
+    },
+    {
+      "id": "europe/greece",
+      "recordCount": 907
+    },
+    {
+      "id": "europe/guernsey-jersey",
+      "recordCount": 15
+    },
+    {
+      "id": "europe/hungary",
+      "recordCount": 1860
+    },
+    {
+      "id": "europe/iceland",
+      "recordCount": 99
+    },
+    {
+      "id": "europe/ireland-and-northern-ireland",
+      "recordCount": 2209
+    },
+    {
+      "id": "europe/isle-of-man",
+      "recordCount": 19
+    },
+    {
+      "id": "europe/italy",
+      "recordCount": 5419
+    },
+    {
+      "id": "europe/kosovo",
+      "recordCount": 69
+    },
+    {
+      "id": "europe/latvia",
+      "recordCount": 650
+    },
+    {
+      "id": "europe/liechtenstein",
+      "recordCount": 37
+    },
+    {
+      "id": "europe/lithuania",
+      "recordCount": 547
+    },
+    {
+      "id": "europe/luxembourg",
+      "recordCount": 245
+    },
+    {
+      "id": "europe/macedonia",
+      "recordCount": 69
+    },
+    {
+      "id": "europe/malta",
+      "recordCount": 95
+    },
+    {
+      "id": "europe/moldova",
+      "recordCount": 265
+    },
+    {
+      "id": "europe/monaco",
+      "recordCount": 7
+    },
+    {
+      "id": "europe/montenegro",
+      "recordCount": 93
+    },
+    {
+      "id": "europe/netherlands",
+      "recordCount": 2960
+    },
+    {
+      "id": "europe/norway",
+      "recordCount": 1460
+    },
+    {
+      "id": "europe/poland",
+      "recordCount": 11373
+    },
+    {
+      "id": "europe/portugal",
+      "recordCount": 2343
+    },
+    {
+      "id": "europe/romania",
+      "recordCount": 647
+    },
+    {
+      "id": "europe/serbia",
+      "recordCount": 510
+    },
+    {
+      "id": "europe/slovakia",
+      "recordCount": 1485
+    },
+    {
+      "id": "europe/slovenia",
+      "recordCount": 500
+    },
+    {
+      "id": "europe/spain",
+      "recordCount": 7909
+    },
+    {
+      "id": "europe/sweden",
+      "recordCount": 2656
+    },
+    {
+      "id": "europe/switzerland",
+      "recordCount": 5731
+    },
+    {
+      "id": "europe/turkey",
+      "recordCount": 1637
+    },
+    {
+      "id": "europe/ukraine",
+      "recordCount": 3133
+    },
+    {
+      "id": "europe/united-kingdom",
+      "recordCount": 7947
+    },
+    {
+      "id": "europe/united-kingdom/england/greater-london",
+      "recordCount": 1599
+    },
+    {
+      "id": "north-america/canada",
+      "recordCount": 4403
+    },
+    {
+      "id": "north-america/greenland",
+      "recordCount": 9
+    },
+    {
+      "id": "north-america/mexico",
+      "recordCount": 3666
+    },
+    {
+      "id": "north-america/us",
+      "recordCount": 30293
+    },
+    {
+      "id": "north-america/us/puerto-rico",
+      "recordCount": 127
+    },
+    {
+      "id": "north-america/us/us-virgin-islands",
+      "recordCount": 0
+    },
+    {
+      "id": "russia",
+      "recordCount": 15151
+    },
+    {
+      "id": "south-america/argentina",
+      "recordCount": 3589
+    },
+    {
+      "id": "south-america/bolivia",
+      "recordCount": 359
+    },
+    {
+      "id": "south-america/brazil",
+      "recordCount": 10957
+    },
+    {
+      "id": "south-america/chile",
+      "recordCount": 1715
+    },
+    {
+      "id": "south-america/colombia",
+      "recordCount": 1289
+    },
+    {
+      "id": "south-america/ecuador",
+      "recordCount": 552
+    },
+    {
+      "id": "south-america/guyana",
+      "recordCount": 13
+    },
+    {
+      "id": "south-america/paraguay",
+      "recordCount": 310
+    },
+    {
+      "id": "south-america/peru",
+      "recordCount": 492
+    },
+    {
+      "id": "south-america/suriname",
+      "recordCount": 11
+    },
+    {
+      "id": "south-america/uruguay",
+      "recordCount": 260
+    },
+    {
+      "id": "south-america/venezuela",
+      "recordCount": 307
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Free machine-readable OpenStreetMap gym directory used by GYMMA, under ODbL 1.0.">
+  <title>GYMMA — OpenStreetMap Gym Data</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to gym data</a>
+  <header class="masthead"><div class="container"><span class="brand">GYMMA</span><span class="tagline">Public gym data &amp; licence</span></div></header>
+  <main id="main" class="container">
+    <h1>OpenStreetMap Gym Data</h1>
+    <p class="date">Last updated: <time datetime="2026-11-26">26 November 2026</time></p>
+    <p>GYMMA's gym directory uses data <strong>© OpenStreetMap contributors</strong>, made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. See <a href="https://www.openstreetmap.org/copyright">OpenStreetMap attribution and copyright information</a>.</p>
+    <section><h2>Download the directory</h2>
+      <p>This free, machine-readable copy contains <strong>214,382 public venue records</strong> from the directory snapshot exported on <time datetime="2026-11-23">23 November 2026</time>. No account, workout, purchase, challenge-completion or private leaderboard records are included.</p>
+      <ul><li><a href="gyms.jsonl.gz" download>Download gym directory — gzip JSON Lines (6.63 MB)</a></li><li><a href="manifest.json">Snapshot manifest, checksum and source-region coverage</a></li><li><a href="LICENSE.txt">Attribution and licence notice</a></li></ul>
+      <p>After decompression, each line is one JSON object with seven fields: <code>id</code>, <code>name</code>, <code>latitude</code>, <code>longitude</code>, <code>kind</code>, <code>address</code> and <code>osm_version</code>. Original OSM node, way or relation identifiers are preserved in the prefixed ID.</p>
+      <p>SHA-256 of the compressed download: <code>5f561a830945722992e6745e6033c8129d4f71faf72ca1ba36d8fbfb1156ff4d</code>.</p>
+    </section>
+    <section><h2>Sources and changes</h2>
+      <p>The directory is derived from <a href="https://download.geofabrik.de/">Geofabrik OpenStreetMap extracts</a>. GYMMA filters fitness centres and outdoor fitness stations, normalizes essential venue fields, represents ways and relations by point locations, and deduplicates records by original OSM identity. This is the public venue directory used for nearby searches, offered without a login or fee under ODbL 1.0.</p>
+      <p>Coverage follows the source regions in the manifest; regional counts overlap and must not be added as unique venues. OpenStreetMap can be incomplete or out of date. A point does not guarantee opening hours, access permission or suitability. There is no guarantee of accuracy. The data licence does not grant rights in GYMMA branding, app code, music, map tiles or third-party videos.</p>
+    </section>
+    <section><h2>Contact</h2><p>Questions about this data offer: <a href="mailto:gymma.support@gmail.com">gymma.support@gmail.com</a>. Publisher: Rudrh Kapoor.</p></section>
+  </main>
+  <footer class="container"><p>GYMMA · <a href="../">Privacy Policy</a> · <a href="../delete-account/">Account deletion</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+GYMMA gym directory — data © OpenStreetMap contributors.
+
+Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+
+Source extracts: https://download.geofabrik.de/
+
+OpenStreetMap attribution: https://www.openstreetmap.org/copyright
+
+This gym-only derivative contains public venue points and essential OSM attributes.
+
+It contains no GYMMA account, purchase, workout or private ranking data.
+
+Coverage is limited to the source regions listed in manifest.json; OpenStreetMap is incomplete.
